@@ -1,0 +1,1279 @@
+{
+  "KoAct 코스닥액티브": [],
+  "TIME 코스닥액티브": [
+    {
+      "name": "레인보우로보틱스",
+      "qty": 29,
+      "weight": 5.61
+    },
+    {
+      "name": "심텍",
+      "qty": 114,
+      "weight": 4.57
+    },
+    {
+      "name": "로보티즈",
+      "qty": 43,
+      "weight": 4.34
+    },
+    {
+      "name": "알테오젠",
+      "qty": 60,
+      "weight": 3.89
+    },
+    {
+      "name": "에코프로",
+      "qty": 151,
+      "weight": 3.74
+    },
+    {
+      "name": "티엘비",
+      "qty": 229,
+      "weight": 3.43
+    },
+    {
+      "name": "안랩",
+      "qty": 56,
+      "weight": 3.25
+    },
+    {
+      "name": "인텍플러스",
+      "qty": 200,
+      "weight": 3.01
+    },
+    {
+      "name": "미코",
+      "qty": 399,
+      "weight": 2.83
+    },
+    {
+      "name": "에코프로비엠",
+      "qty": 89,
+      "weight": 2.78
+    },
+    {
+      "name": "삼현",
+      "qty": 120,
+      "weight": 2.76
+    },
+    {
+      "name": "에스피지",
+      "qty": 80,
+      "weight": 2.68
+    },
+    {
+      "name": "기가비스",
+      "qty": 89,
+      "weight": 2.53
+    },
+    {
+      "name": "RFHIC",
+      "qty": 99,
+      "weight": 2.35
+    },
+    {
+      "name": "주성엔지니어링",
+      "qty": 40,
+      "weight": 2.26
+    },
+    {
+      "name": "에이치브이엠",
+      "qty": 100,
+      "weight": 2.18
+    },
+    {
+      "name": "비나텍",
+      "qty": 50,
+      "weight": 2.12
+    },
+    {
+      "name": "올릭스",
+      "qty": 50,
+      "weight": 1.88
+    },
+    {
+      "name": "디케이티",
+      "qty": 150,
+      "weight": 1.79
+    },
+    {
+      "name": "피에스케이홀딩스",
+      "qty": 35,
+      "weight": 1.79
+    },
+    {
+      "name": "하나머티리얼즈",
+      "qty": 119,
+      "weight": 1.78
+    },
+    {
+      "name": "대주전자재료",
+      "qty": 49,
+      "weight": 1.71
+    },
+    {
+      "name": "테스",
+      "qty": 50,
+      "weight": 1.58
+    },
+    {
+      "name": "이오테크닉스",
+      "qty": 14,
+      "weight": 1.55
+    },
+    {
+      "name": "엘리스",
+      "qty": 79,
+      "weight": 1.53
+    },
+    {
+      "name": "루닛",
+      "qty": 259,
+      "weight": 1.52
+    },
+    {
+      "name": "원익IPS",
+      "qty": 54,
+      "weight": 1.37
+    },
+    {
+      "name": "피에스케이",
+      "qty": 44,
+      "weight": 1.37
+    },
+    {
+      "name": "ISC",
+      "qty": 29,
+      "weight": 1.34
+    },
+    {
+      "name": "지엔씨에너지",
+      "qty": 120,
+      "weight": 1.31
+    },
+    {
+      "name": "엘티씨",
+      "qty": 99,
+      "weight": 1.29
+    },
+    {
+      "name": "원익홀딩스",
+      "qty": 116,
+      "weight": 1.22
+    },
+    {
+      "name": "HPSP",
+      "qty": 81,
+      "weight": 1.21
+    },
+    {
+      "name": "샘씨엔에스",
+      "qty": 249,
+      "weight": 1.13
+    },
+    {
+      "name": "프로티나",
+      "qty": 50,
+      "weight": 1.1
+    },
+    {
+      "name": "지투지바이오",
+      "qty": 60,
+      "weight": 1.03
+    },
+    {
+      "name": "RF머트리얼즈",
+      "qty": 99,
+      "weight": 1.0
+    },
+    {
+      "name": "두산테스나",
+      "qty": 39,
+      "weight": 0.99
+    },
+    {
+      "name": "디앤디파마텍",
+      "qty": 62,
+      "weight": 0.9
+    },
+    {
+      "name": "티에프이",
+      "qty": 45,
+      "weight": 0.89
+    },
+    {
+      "name": "HLB",
+      "qty": 88,
+      "weight": 0.88
+    },
+    {
+      "name": "리브스메드",
+      "qty": 50,
+      "weight": 0.87
+    },
+    {
+      "name": "스피어",
+      "qty": 99,
+      "weight": 0.85
+    },
+    {
+      "name": "대한광통신",
+      "qty": 181,
+      "weight": 0.85
+    },
+    {
+      "name": "리가켐바이오",
+      "qty": 35,
+      "weight": 0.81
+    },
+    {
+      "name": "코세스",
+      "qty": 60,
+      "weight": 0.8
+    },
+    {
+      "name": "티에스이",
+      "qty": 13,
+      "weight": 0.8
+    },
+    {
+      "name": "제주반도체",
+      "qty": 40,
+      "weight": 0.76
+    },
+    {
+      "name": "티씨케이",
+      "qty": 12,
+      "weight": 0.75
+    },
+    {
+      "name": "리노공업",
+      "qty": 40,
+      "weight": 0.73
+    },
+    {
+      "name": "하나마이크론",
+      "qty": 83,
+      "weight": 0.7
+    },
+    {
+      "name": "선익시스템",
+      "qty": 25,
+      "weight": 0.69
+    },
+    {
+      "name": "브이엠",
+      "qty": 49,
+      "weight": 0.66
+    },
+    {
+      "name": "유진테크",
+      "qty": 21,
+      "weight": 0.6
+    },
+    {
+      "name": "엑시콘",
+      "qty": 24,
+      "weight": 0.51
+    },
+    {
+      "name": "엘앤씨바이오",
+      "qty": 60,
+      "weight": 0.47
+    },
+    {
+      "name": "필옵틱스",
+      "qty": 51,
+      "weight": 0.45
+    },
+    {
+      "name": "더블유씨피",
+      "qty": 150,
+      "weight": 0.34
+    }
+  ],
+  "PLUS 코스닥150액티브": [],
+  "TIGER 코스닥액티브": [],
+  "UNICORN SK하이닉스밸류체인액티브": [],
+  "WON 반도체밸류체인액티브": [],
+  "RISE 비메모리반도체액티브": [],
+  "TIGER 코리아테크액티브": [],
+  "TIME K바이오액티브": [
+    {
+      "name": "셀트리온",
+      "qty": 617,
+      "weight": 24.95
+    },
+    {
+      "name": "삼성바이오로직스",
+      "qty": 42,
+      "weight": 9.96
+    },
+    {
+      "name": "한미약품",
+      "qty": 83,
+      "weight": 7.45
+    },
+    {
+      "name": "한올바이오파마",
+      "qty": 498,
+      "weight": 5.45
+    },
+    {
+      "name": "올릭스",
+      "qty": 263,
+      "weight": 5.27
+    },
+    {
+      "name": "알테오젠",
+      "qty": 150,
+      "weight": 5.17
+    },
+    {
+      "name": "디앤디파마텍",
+      "qty": 549,
+      "weight": 4.24
+    },
+    {
+      "name": "보로노이",
+      "qty": 152,
+      "weight": 3.92
+    },
+    {
+      "name": "지투지바이오",
+      "qty": 399,
+      "weight": 3.65
+    },
+    {
+      "name": "SK바이오팜",
+      "qty": 207,
+      "weight": 3.48
+    },
+    {
+      "name": "알지노믹스",
+      "qty": 486,
+      "weight": 2.69
+    },
+    {
+      "name": "에이비엘바이오",
+      "qty": 273,
+      "weight": 2.32
+    },
+    {
+      "name": "리가켐바이오",
+      "qty": 187,
+      "weight": 2.29
+    },
+    {
+      "name": "인제니아테라퓨틱스(Reg.S)",
+      "qty": 435,
+      "weight": 2.25
+    },
+    {
+      "name": "프로티나",
+      "qty": 185,
+      "weight": 2.18
+    },
+    {
+      "name": "리브스메드",
+      "qty": 226,
+      "weight": 2.09
+    },
+    {
+      "name": "인벤티지랩",
+      "qty": 330,
+      "weight": 1.47
+    },
+    {
+      "name": "에스티팜",
+      "qty": 89,
+      "weight": 1.34
+    },
+    {
+      "name": "오스코텍",
+      "qty": 226,
+      "weight": 1.3
+    },
+    {
+      "name": "유한양행",
+      "qty": 87,
+      "weight": 1.26
+    },
+    {
+      "name": "파마리서치",
+      "qty": 24,
+      "weight": 1.17
+    },
+    {
+      "name": "지씨지놈",
+      "qty": 567,
+      "weight": 1.13
+    },
+    {
+      "name": "루닛",
+      "qty": 300,
+      "weight": 0.94
+    },
+    {
+      "name": "HLB",
+      "qty": 165,
+      "weight": 0.88
+    },
+    {
+      "name": "녹십자",
+      "qty": 35,
+      "weight": 0.8
+    },
+    {
+      "name": "에이프릴바이오",
+      "qty": 258,
+      "weight": 0.77
+    },
+    {
+      "name": "휴젤",
+      "qty": 12,
+      "weight": 0.45
+    },
+    {
+      "name": "동국제약",
+      "qty": 86,
+      "weight": 0.43
+    },
+    {
+      "name": "씨어스",
+      "qty": 137,
+      "weight": 0.41
+    }
+  ],
+  "KoAct 바이오헬스케어액티브": [],
+  "TIGER 기술이전바이오액티브": [],
+  "TIME 글로벌AI인공지능액티브": [
+    {
+      "name": "Amazon.com Inc",
+      "qty": 149,
+      "weight": 5.95
+    },
+    {
+      "name": "Microsoft Corp",
+      "qty": 62,
+      "weight": 4.48
+    },
+    {
+      "name": "International Business Machines Corp",
+      "qty": 119,
+      "weight": 4.46
+    },
+    {
+      "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+      "qty": 0,
+      "weight": 4.19
+    },
+    {
+      "name": "QUALCOMM Inc",
+      "qty": 147,
+      "weight": 3.82
+    },
+    {
+      "name": "Advanced Micro Devices Inc",
+      "qty": 54,
+      "weight": 3.81
+    },
+    {
+      "name": "Alphabet Inc",
+      "qty": 72,
+      "weight": 3.25
+    },
+    {
+      "name": "Meta Platforms Inc",
+      "qty": 32,
+      "weight": 3.15
+    },
+    {
+      "name": "TIME 차이나AI테크액티브",
+      "qty": 2039,
+      "weight": 3.11
+    },
+    {
+      "name": "Anthropic PBC",
+      "qty": 159,
+      "weight": 2.68
+    },
+    {
+      "name": "Intel Corp",
+      "qty": 281,
+      "weight": 2.67
+    },
+    {
+      "name": "UBTech Robotics Corp Ltd",
+      "qty": 2140,
+      "weight": 2.66
+    },
+    {
+      "name": "Bloom Energy Corp",
+      "qty": 69,
+      "weight": 2.38
+    },
+    {
+      "name": "Accenture PLC",
+      "qty": 68,
+      "weight": 2.35
+    },
+    {
+      "name": "SAP SE",
+      "qty": 70,
+      "weight": 2.19
+    },
+    {
+      "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+      "qty": 37,
+      "weight": 2.13
+    },
+    {
+      "name": "Palo Alto Networks Inc",
+      "qty": 34,
+      "weight": 2.06
+    },
+    {
+      "name": "레인보우로보틱스",
+      "qty": 30,
+      "weight": 1.95
+    },
+    {
+      "name": "Okta Inc",
+      "qty": 61,
+      "weight": 1.91
+    },
+    {
+      "name": "Roper Technologies Inc",
+      "qty": 26,
+      "weight": 1.91
+    },
+    {
+      "name": "Tesla Inc",
+      "qty": 29,
+      "weight": 1.87
+    },
+    {
+      "name": "Salesforce Inc",
+      "qty": 63,
+      "weight": 1.86
+    },
+    {
+      "name": "SK hynix Inc",
+      "qty": 91,
+      "weight": 1.85
+    },
+    {
+      "name": "Crowdstrike Holdings Inc",
+      "qty": 52,
+      "weight": 1.84
+    },
+    {
+      "name": "Snowflake Inc",
+      "qty": 40,
+      "weight": 1.82
+    },
+    {
+      "name": "ServiceNow Inc",
+      "qty": 130,
+      "weight": 1.79
+    },
+    {
+      "name": "Seagate Technology Holdings PLC",
+      "qty": 19,
+      "weight": 1.72
+    },
+    {
+      "name": "Lumentum Holdings Inc",
+      "qty": 19,
+      "weight": 1.68
+    },
+    {
+      "name": "삼성전기",
+      "qty": 14,
+      "weight": 1.6
+    },
+    {
+      "name": "Western Digital Corp",
+      "qty": 30,
+      "weight": 1.54
+    },
+    {
+      "name": "Arista Networks Inc",
+      "qty": 50,
+      "weight": 1.49
+    },
+    {
+      "name": "Sandisk Corp",
+      "qty": 102,
+      "weight": 1.46
+    },
+    {
+      "name": "Fujitsu Ltd",
+      "qty": 426,
+      "weight": 1.45
+    },
+    {
+      "name": "Alibaba Group Holding Ltd",
+      "qty": 104,
+      "weight": 1.4
+    },
+    {
+      "name": "NVIDIA Corp",
+      "qty": 56,
+      "weight": 1.33
+    },
+    {
+      "name": "Quantinuum Inc",
+      "qty": 206,
+      "weight": 1.23
+    },
+    {
+      "name": "NetApp Inc",
+      "qty": 38,
+      "weight": 1.04
+    },
+    {
+      "name": "Murata Manufacturing Co Ltd",
+      "qty": 198,
+      "weight": 1.04
+    },
+    {
+      "name": "IonQ Inc",
+      "qty": 234,
+      "weight": 0.99
+    },
+    {
+      "name": "Horizon Robotics",
+      "qty": 15852,
+      "weight": 0.97
+    },
+    {
+      "name": "Broadcom Inc",
+      "qty": 18,
+      "weight": 0.94
+    },
+    {
+      "name": "eBay Inc",
+      "qty": 55,
+      "weight": 0.91
+    },
+    {
+      "name": "ASML Holding NV",
+      "qty": 4,
+      "weight": 0.81
+    },
+    {
+      "name": "Teradyne Inc",
+      "qty": 20,
+      "weight": 0.76
+    },
+    {
+      "name": "NAURA Technology Group Co Ltd",
+      "qty": 52,
+      "weight": 0.67
+    },
+    {
+      "name": "Hua Hong Grace Semiconductor Ltd",
+      "qty": 447,
+      "weight": 0.67
+    },
+    {
+      "name": "Semiconductor Manufacturing International Corp",
+      "qty": 641,
+      "weight": 0.66
+    },
+    {
+      "name": "Zhongji Innolight Co Ltd",
+      "qty": 57,
+      "weight": 0.64
+    },
+    {
+      "name": "Eoptolink Technology Inc Ltd",
+      "qty": 126,
+      "weight": 0.64
+    }
+  ],
+  "KoAct 글로벌AI&로봇액티브": [],
+  "KoAct AI인프라액티브": [],
+  "KODEX 로봇액티브": [],
+  "KoAct 글로벌K컬처밸류체인액티브": [],
+  "TIME K컬처액티브": [
+    {
+      "name": "와이지엔터테인먼트",
+      "qty": 1162,
+      "weight": 6.53
+    },
+    {
+      "name": "올릭스",
+      "qty": 485,
+      "weight": 5.91
+    },
+    {
+      "name": "에스엠",
+      "qty": 530,
+      "weight": 5.76
+    },
+    {
+      "name": "하이브",
+      "qty": 280,
+      "weight": 5.72
+    },
+    {
+      "name": "CJ ENM",
+      "qty": 921,
+      "weight": 5.59
+    },
+    {
+      "name": "파마리서치",
+      "qty": 180,
+      "weight": 5.35
+    },
+    {
+      "name": "스튜디오드래곤",
+      "qty": 1402,
+      "weight": 5.08
+    },
+    {
+      "name": "크래프톤",
+      "qty": 223,
+      "weight": 4.97
+    },
+    {
+      "name": "JYP Ent.",
+      "qty": 896,
+      "weight": 4.97
+    },
+    {
+      "name": "시프트업",
+      "qty": 1553,
+      "weight": 4.75
+    },
+    {
+      "name": "펄어비스",
+      "qty": 1310,
+      "weight": 4.66
+    },
+    {
+      "name": "휴젤",
+      "qty": 204,
+      "weight": 4.64
+    },
+    {
+      "name": "한국콜마",
+      "qty": 266,
+      "weight": 4.14
+    },
+    {
+      "name": "제일기획",
+      "qty": 1767,
+      "weight": 3.81
+    },
+    {
+      "name": "NC",
+      "qty": 173,
+      "weight": 3.61
+    },
+    {
+      "name": "SAMG엔터",
+      "qty": 1963,
+      "weight": 3.38
+    },
+    {
+      "name": "엘앤씨바이오",
+      "qty": 1262,
+      "weight": 3.22
+    },
+    {
+      "name": "이노션",
+      "qty": 1350,
+      "weight": 2.56
+    },
+    {
+      "name": "코스맥스",
+      "qty": 63,
+      "weight": 2.33
+    },
+    {
+      "name": "CJ CGV",
+      "qty": 3749,
+      "weight": 2.22
+    },
+    {
+      "name": "넷마블",
+      "qty": 635,
+      "weight": 2.18
+    },
+    {
+      "name": "클래시스",
+      "qty": 650,
+      "weight": 1.65
+    },
+    {
+      "name": "에이피알",
+      "qty": 41,
+      "weight": 1.48
+    },
+    {
+      "name": "농심",
+      "qty": 26,
+      "weight": 1.0
+    },
+    {
+      "name": "KT&G",
+      "qty": 46,
+      "weight": 0.87
+    },
+    {
+      "name": "CJ",
+      "qty": 6,
+      "weight": 0.09
+    }
+  ],
+  "KoAct 배당성장액티브": [],
+  "TIME Korea플러스배당액티브": [
+    {
+      "name": "SK하이닉스",
+      "qty": 31,
+      "weight": 8.66
+    },
+    {
+      "name": "삼성전자우",
+      "qty": 162,
+      "weight": 5.57
+    },
+    {
+      "name": "메리츠금융지주",
+      "qty": 179,
+      "weight": 5.26
+    },
+    {
+      "name": "DB손해보험",
+      "qty": 150,
+      "weight": 5.26
+    },
+    {
+      "name": "한국금융지주",
+      "qty": 150,
+      "weight": 5.14
+    },
+    {
+      "name": "KB금융",
+      "qty": 149,
+      "weight": 4.78
+    },
+    {
+      "name": "우리금융지주",
+      "qty": 699,
+      "weight": 4.76
+    },
+    {
+      "name": "삼성전자",
+      "qty": 99,
+      "weight": 4.19
+    },
+    {
+      "name": "JB금융지주",
+      "qty": 801,
+      "weight": 4.16
+    },
+    {
+      "name": "하나금융지주",
+      "qty": 150,
+      "weight": 3.92
+    },
+    {
+      "name": "삼양식품",
+      "qty": 11,
+      "weight": 3.05
+    },
+    {
+      "name": "기업은행",
+      "qty": 699,
+      "weight": 2.88
+    },
+    {
+      "name": "BNK금융지주",
+      "qty": 995,
+      "weight": 2.84
+    },
+    {
+      "name": "SK스퀘어",
+      "qty": 15,
+      "weight": 2.71
+    },
+    {
+      "name": "삼성E&A",
+      "qty": 199,
+      "weight": 2.66
+    },
+    {
+      "name": "삼성물산",
+      "qty": 41,
+      "weight": 2.57
+    },
+    {
+      "name": "삼성생명",
+      "qty": 34,
+      "weight": 2.06
+    },
+    {
+      "name": "키움증권",
+      "qty": 40,
+      "weight": 2.04
+    },
+    {
+      "name": "SK텔레콤",
+      "qty": 129,
+      "weight": 1.93
+    },
+    {
+      "name": "SK",
+      "qty": 16,
+      "weight": 1.92
+    },
+    {
+      "name": "농심",
+      "qty": 25,
+      "weight": 1.88
+    },
+    {
+      "name": "KT&G",
+      "qty": 49,
+      "weight": 1.81
+    },
+    {
+      "name": "삼성증권",
+      "qty": 100,
+      "weight": 1.76
+    },
+    {
+      "name": "삼성화재",
+      "qty": 14,
+      "weight": 1.73
+    },
+    {
+      "name": "NH투자증권",
+      "qty": 325,
+      "weight": 1.72
+    },
+    {
+      "name": "신세계",
+      "qty": 30,
+      "weight": 1.69
+    },
+    {
+      "name": "대한항공",
+      "qty": 249,
+      "weight": 1.67
+    },
+    {
+      "name": "미래에셋증권",
+      "qty": 300,
+      "weight": 1.65
+    },
+    {
+      "name": "한화투자증권",
+      "qty": 1798,
+      "weight": 1.51
+    },
+    {
+      "name": "유안타증권",
+      "qty": 1494,
+      "weight": 1.32
+    },
+    {
+      "name": "신한지주",
+      "qty": 60,
+      "weight": 1.14
+    },
+    {
+      "name": "기아",
+      "qty": 49,
+      "weight": 1.04
+    },
+    {
+      "name": "GS",
+      "qty": 60,
+      "weight": 0.99
+    },
+    {
+      "name": "KT",
+      "qty": 99,
+      "weight": 0.95
+    },
+    {
+      "name": "현대차",
+      "qty": 9,
+      "weight": 0.53
+    },
+    {
+      "name": "iM금융지주",
+      "qty": 136,
+      "weight": 0.48
+    },
+    {
+      "name": "현대차2우B",
+      "qty": 12,
+      "weight": 0.39
+    }
+  ],
+  "KODEX 신재생에너지액티브": [],
+  "TIMEFOLIO K신재생에너지액티브": [
+    {
+      "name": "삼성SDI",
+      "qty": 459,
+      "weight": 10.92
+    },
+    {
+      "name": "씨에스윈드",
+      "qty": 4230,
+      "weight": 8.94
+    },
+    {
+      "name": "한화솔루션",
+      "qty": 6821,
+      "weight": 8.14
+    },
+    {
+      "name": "포스코DX",
+      "qty": 6587,
+      "weight": 7.44
+    },
+    {
+      "name": "삼성전자",
+      "qty": 720,
+      "weight": 7.21
+    },
+    {
+      "name": "SK하이닉스",
+      "qty": 106,
+      "weight": 7.01
+    },
+    {
+      "name": "두산퓨얼셀",
+      "qty": 4400,
+      "weight": 6.63
+    },
+    {
+      "name": "한화",
+      "qty": 1300,
+      "weight": 5.33
+    },
+    {
+      "name": "현대차",
+      "qty": 360,
+      "weight": 5.04
+    },
+    {
+      "name": "SK오션플랜트",
+      "qty": 9002,
+      "weight": 4.55
+    },
+    {
+      "name": "삼성전기",
+      "qty": 63,
+      "weight": 3.21
+    },
+    {
+      "name": "POSCO홀딩스",
+      "qty": 240,
+      "weight": 3.18
+    },
+    {
+      "name": "비나텍",
+      "qty": 478,
+      "weight": 3.04
+    },
+    {
+      "name": "SK",
+      "qty": 95,
+      "weight": 2.7
+    },
+    {
+      "name": "현대모비스",
+      "qty": 150,
+      "weight": 2.58
+    },
+    {
+      "name": "LS ELECTRIC",
+      "qty": 280,
+      "weight": 2.18
+    },
+    {
+      "name": "HD한국조선해양",
+      "qty": 127,
+      "weight": 1.58
+    },
+    {
+      "name": "LG화학",
+      "qty": 128,
+      "weight": 1.46
+    },
+    {
+      "name": "가온전선",
+      "qty": 100,
+      "weight": 1.38
+    },
+    {
+      "name": "삼성중공업",
+      "qty": 1637,
+      "weight": 1.36
+    },
+    {
+      "name": "LG전자",
+      "qty": 167,
+      "weight": 1.3
+    },
+    {
+      "name": "GS",
+      "qty": 300,
+      "weight": 1.18
+    },
+    {
+      "name": "서진시스템",
+      "qty": 500,
+      "weight": 0.88
+    },
+    {
+      "name": "산일전기",
+      "qty": 100,
+      "weight": 0.72
+    },
+    {
+      "name": "기아",
+      "qty": 130,
+      "weight": 0.65
+    },
+    {
+      "name": "신성이엔지",
+      "qty": 1000,
+      "weight": 0.61
+    },
+    {
+      "name": "현대제철",
+      "qty": 260,
+      "weight": 0.36
+    }
+  ],
+  "KODEX K-친환경조선해운액티브": [],
+  "TIME K이노베이션액티브": [
+    {
+      "name": "셀트리온",
+      "qty": 601,
+      "weight": 14.12
+    },
+    {
+      "name": "삼성바이오로직스",
+      "qty": 78,
+      "weight": 10.75
+    },
+    {
+      "name": "삼성SDI",
+      "qty": 195,
+      "weight": 9.57
+    },
+    {
+      "name": "서진시스템",
+      "qty": 2550,
+      "weight": 9.21
+    },
+    {
+      "name": "크래프톤",
+      "qty": 350,
+      "weight": 7.47
+    },
+    {
+      "name": "NAVER",
+      "qty": 421,
+      "weight": 7.39
+    },
+    {
+      "name": "알테오젠",
+      "qty": 347,
+      "weight": 6.96
+    },
+    {
+      "name": "NC",
+      "qty": 329,
+      "weight": 6.56
+    },
+    {
+      "name": "LG에너지솔루션",
+      "qty": 141,
+      "weight": 4.76
+    },
+    {
+      "name": "POSCO홀딩스",
+      "qty": 170,
+      "weight": 4.65
+    },
+    {
+      "name": "넷마블",
+      "qty": 1250,
+      "weight": 4.11
+    },
+    {
+      "name": "한미약품",
+      "qty": 53,
+      "weight": 2.77
+    },
+    {
+      "name": "카카오",
+      "qty": 699,
+      "weight": 2.32
+    },
+    {
+      "name": "레인보우로보틱스",
+      "qty": 25,
+      "weight": 1.5
+    },
+    {
+      "name": "비나텍",
+      "qty": 100,
+      "weight": 1.31
+    },
+    {
+      "name": "안랩",
+      "qty": 60,
+      "weight": 1.08
+    },
+    {
+      "name": "보로노이",
+      "qty": 70,
+      "weight": 1.05
+    },
+    {
+      "name": "삼현",
+      "qty": 130,
+      "weight": 0.93
+    },
+    {
+      "name": "올릭스",
+      "qty": 69,
+      "weight": 0.8
+    },
+    {
+      "name": "루닛",
+      "qty": 349,
+      "weight": 0.63
+    },
+    {
+      "name": "코세스",
+      "qty": 147,
+      "weight": 0.61
+    },
+    {
+      "name": "지니언스",
+      "qty": 100,
+      "weight": 0.5
+    },
+    {
+      "name": "알지노믹스",
+      "qty": 149,
+      "weight": 0.48
+    }
+  ],
+  "KoAct 반도체&2차전지핵심소재액티브": [],
+  "PLUS K제조업핵심기업액티브": []
+}
